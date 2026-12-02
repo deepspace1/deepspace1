@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-label="Harsh Kumar — AI Engineer &amp; Full-Stack Developer">
+  <defs>
+    <linearGradient id="bd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="bd-name" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="bd-scan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="bd-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1e293b" opacity="0.65"/>
+    </pattern>
+
+    <filter id="bd-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+
+    <clipPath id="bd-clip">
+      <rect x="0" y="0" width="1200" height="360" rx="16"/>
+    </clipPath>
+
+    <style><![CDATA[
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      @keyframes bdPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes bdBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes bdScan {
+        0% { transform: translateY(-10px); opacity: 0; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateY(360px); opacity: 0; }
+      }
+      @keyframes bdActiveLine {
+        0%, 12% { transform: translateY(0px); }
+        16%, 26% { transform: translateY(26px); }
+        30%, 40% { transform: translateY(52px); }
+        44%, 54% { transform: translateY(78px); }
+        58%, 68% { transform: translateY(104px); }
+        72%, 82% { transform: translateY(130px); }
+        86%, 96% { transform: translateY(156px); }
+        100% { transform: translateY(0px); }
+      }
+      @keyframes bdRole1 {
+        0%, 28% { opacity: 1; transform: translateY(0px); }
+        33%, 95% { opacity: 0; transform: translateY(-4px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes bdRole2 {
+        0%, 28% { opacity: 0; transform: translateY(4px); }
+        33%, 61% { opacity: 1; transform: translateY(0px); }
+        66%, 100% { opacity: 0; transform: translateY(-4px); }
+      }
+      @keyframes bdRole3 {
+        0%, 61% { opacity: 0; transform: translateY(4px); }
+        66%, 95% { opacity: 1; transform: translateY(0px); }
+        100% { opacity: 0; transform: translateY(-4px); }
+      }
+      .bd-dot { transform-origin: 68px 58px; animation: bdPulse 2.2s ease-in-out infinite; }
+      .bd-cursor { animation: bdBlink 1s step-end infinite; }
+      .bd-laser { animation: bdScan 6s linear infinite; }
+      .bd-hl { animation: bdActiveLine 10s ease-in-out infinite; }
+      .bd-r1 { animation: bdRole1 9s ease-in-out infinite; }
+      .bd-r2 { animation: bdRole2 9s ease-in-out infinite; opacity: 0; }
+      .bd-r3 { animation: bdRole3 9s ease-in-out infinite; opacity: 0; }
+      @media (prefers-reduced-motion: reduce) {
+        .bd-dot, .bd-cursor, .bd-laser, .bd-hl, .bd-r2, .bd-r3 { animation: none !important; }
+        .bd-r1 { animation: none !important; opacity: 1 !important; transform: none !important; }
+        .bd-r2, .bd-r3 { opacity: 0 !important; }
+        .bd-laser { opacity: 0 !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#bd-clip)">
+    <!-- Canvas & Subtle Grid -->
+    <rect width="1200" height="360" rx="16" fill="url(#bd-bg)"/>
+    <rect width="1200" height="360" fill="url(#bd-dots)"/>
+
+    <!-- Ambient Breathing Glows -->
+    <circle cx="170" cy="70" r="170" fill="#0ea5e9" opacity="0.14" filter="url(#bd-blur)">
+      <animate attributeName="cx" values="170;210;170" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="290" r="190" fill="#6366f1" opacity="0.14" filter="url(#bd-blur)">
+      <animate attributeName="cy" values="290;250;290" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle Scanline -->
+    <rect class="bd-laser" x="0" y="0" width="1200" height="2" fill="url(#bd-scan)"/>
+
+    <!-- Status Pill -->
+    <rect x="48" y="42" width="286" height="32" rx="16" fill="#0f1e2e" stroke="#10b981" stroke-width="1"/>
+    <circle class="bd-dot" cx="68" cy="58" r="4.5" fill="#34d399"/>
+    <text x="84" y="62.5" class="mono" font-size="11.5" font-weight="600" fill="#34d399" letter-spacing="0.4">OPEN TO AI / GENAI ROLES • 2026</text>
+
+    <!-- Terminal Prompt -->
+    <text x="50" y="114" class="mono" font-size="14" fill="#64748b">$ whoami --stack=ai-fullstack</text>
+
+    <!-- Name with Shimmer Gradient -->
+    <text x="48" y="170" class="sans" font-size="54" font-weight="800" fill="url(#bd-name)" letter-spacing="-1">Harsh Kumar</text>
+
+    <!-- Cycling Role Headlines (Static fallback shows Role 1 cleanly) -->
+    <text x="50" y="210" class="sans bd-r1" font-size="20" font-weight="600" fill="#e2e8f0">AI Engineer — LangGraph, RAG &amp; Autonomous Agents</text>
+    <text x="50" y="210" class="sans bd-r2" font-size="20" font-weight="600" fill="#e2e8f0">Full-Stack Developer — Python, FastAPI, React &amp; Next.js</text>
+    <text x="50" y="210" class="sans bd-r3" font-size="20" font-weight="600" fill="#e2e8f0">BE CSE &apos;26 • Ramaiah Institute of Technology</text>
+
+    <!-- Concise Subtitle -->
+    <text x="50" y="246" class="sans" font-size="14.5" fill="#94a3b8">Shipping evaluated RAG pipelines, multimodal video AI, and scalable web apps.</text>
+
+    <!-- Minimal Meta Pills (centered text, generous widths) -->
+    <rect x="50" y="274" width="128" height="30" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+    <text x="114" y="293.5" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">@deepspace1</text>
+
+    <rect x="190" y="274" width="194" height="30" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+    <text x="287" y="293.5" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">India • Remote/Onsite</text>
+
+    <rect x="396" y="274" width="154" height="30" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+    <text x="473" y="293.5" text-anchor="middle" class="mono" font-size="12" fill="#cbd5e1">25+ Public Repos</text>
+
+    <!-- Right IDE Code Window -->
+    <rect x="620" y="40" width="532" height="278" rx="12" fill="#0d1322" stroke="#1e293b" stroke-width="1.2" opacity="0.96"/>
+    <rect x="620" y="40" width="532" height="34" rx="12" fill="#131c31"/>
+    <rect x="620" y="62" width="532" height="12" fill="#131c31"/>
+    <circle cx="642" cy="57" r="5" fill="#ef4444"/>
+    <circle cx="660" cy="57" r="5" fill="#f59e0b"/>
+    <circle cx="678" cy="57" r="5" fill="#10b981"/>
+    <text x="886" y="61" text-anchor="middle" class="mono" font-size="11.5" fill="#64748b">rag_agent.py</text>
+
+    <!-- Active Line Highlight (moves cleanly down lines 1..7) -->
+    <rect class="bd-hl" x="622" y="104" width="528" height="24" fill="#38bdf8" opacity="0.08"/>
+
+    <!-- Line Numbers -->
+    <text x="632" y="121" class="mono" font-size="12" fill="#64748b">1</text>
+    <text x="632" y="147" class="mono" font-size="12" fill="#64748b">2</text>
+    <text x="632" y="173" class="mono" font-size="12" fill="#64748b">3</text>
+    <text x="632" y="199" class="mono" font-size="12" fill="#64748b">4</text>
+    <text x="632" y="225" class="mono" font-size="12" fill="#64748b">5</text>
+    <text x="632" y="251" class="mono" font-size="12" fill="#64748b">6</text>
+    <text x="632" y="277" class="mono" font-size="12" fill="#64748b">7</text>
+
+    <!-- Code Lines (always crisp &amp; visible; highlighted dynamically) -->
+    <text x="652" y="121" class="mono" font-size="12"><tspan fill="#c084fc">from</tspan><tspan fill="#e2e8f0"> langgraph.graph </tspan><tspan fill="#c084fc">import</tspan><tspan fill="#e2e8f0"> StateGraph</tspan></text>
+    <text x="652" y="147" class="mono" font-size="12"><tspan fill="#c084fc">from</tspan><tspan fill="#e2e8f0"> deepeval.metrics </tspan><tspan fill="#c084fc">import</tspan><tspan fill="#e2e8f0"> FaithfulnessMetric</tspan></text>
+    <text x="652" y="173" class="mono" font-size="12"><tspan fill="#64748b"># Two-stage hybrid retrieval + rerank</tspan></text>
+    <text x="652" y="199" class="mono" font-size="12"><tspan fill="#e2e8f0">graph </tspan><tspan fill="#c084fc">=</tspan><tspan fill="#38bdf8"> build_rag_graph</tspan><tspan fill="#e2e8f0">(rerank=</tspan><tspan fill="#34d399">&quot;cross-encoder&quot;</tspan><tspan fill="#e2e8f0">)</tspan></text>
+    <text x="652" y="225" class="mono" font-size="12"><tspan fill="#e2e8f0">answer </tspan><tspan fill="#c084fc">=</tspan><tspan fill="#e2e8f0"> graph.</tspan><tspan fill="#38bdf8">invoke</tspan><tspan fill="#e2e8f0">(&#123;</tspan><tspan fill="#34d399">&quot;query&quot;</tspan><tspan fill="#e2e8f0">: query&#125;)</tspan></text>
+    <text x="652" y="251" class="mono" font-size="12"><tspan fill="#e2e8f0">score </tspan><tspan fill="#c084fc">=</tspan><tspan fill="#38bdf8"> FaithfulnessMetric</tspan><tspan fill="#e2e8f0">().</tspan><tspan fill="#38bdf8">measure</tspan><tspan fill="#e2e8f0">(answer)</tspan></text>
+    <text x="652" y="277" class="mono" font-size="12"><tspan fill="#c084fc">assert</tspan><tspan fill="#e2e8f0"> score &gt;= </tspan><tspan fill="#34d399">0.90</tspan><tspan fill="#64748b">  # verified output</tspan></text>
+
+    <!-- Blinking Cursor -->
+    <rect class="bd-cursor" x="955" y="264" width="8" height="16" rx="1.5" fill="#22d3ee"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="16" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>
