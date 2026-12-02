@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="100%" role="img" aria-label="Chat With Your SQL Database">
+  <defs>
+    <style><![CDATA[
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+    ]]></style>
+  </defs>
+  <rect x="0.6" y="0.6" width="578.8" height="188.8" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="0.6" y="0.6" width="578.8" height="3.5" rx="2" fill="#0284c7" opacity="0.9"/>
+
+  <circle cx="28" cy="30" r="4" fill="#0284c7">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="34" class="mono" font-size="11" font-weight="700" fill="#0284c7" letter-spacing="0.7">01 / TEXT-TO-SQL AGENT</text>
+
+  <rect x="458" y="18" width="98" height="26" rx="13" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1"/>
+  <text x="507" y="35" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#0284c7">Explore &#8594;</text>
+
+  <text x="24" y="68" class="sans" font-size="21" font-weight="700" fill="#0f172a">Chat With Your SQL Database</text>
+  <text x="24" y="96" class="sans" font-size="13.5" fill="#475569">Natural-language interface converting conversational questions</text>
+  <text x="24" y="117" class="sans" font-size="13.5" fill="#475569">into real-time MySQL queries with LangChain &amp; Groq.</text>
+
+  <rect x="24.0" y="142" width="90.4" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="69.2" y="159" text-anchor="middle" class="mono" font-size="11.2" font-weight="500" fill="#1e293b">LangChain</text><rect x="124.4" y="142" width="84.0" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="166.4" y="159" text-anchor="middle" class="mono" font-size="11.2" font-weight="500" fill="#1e293b">Groq</text><rect x="218.4" y="142" width="84.0" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="260.4" y="159" text-anchor="middle" class="mono" font-size="11.2" font-weight="500" fill="#1e293b">MySQL</text><rect x="312.4" y="142" width="90.4" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><text x="357.6" y="159" text-anchor="middle" class="mono" font-size="11.2" font-weight="500" fill="#1e293b">Streamlit</text>
+</svg>
